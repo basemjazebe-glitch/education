@@ -149,3 +149,18 @@ footer{color:#929BA7}
   box-shadow:inset -3px 0 #B8C0C9;
 }
 .side .nav.selected svg{color:#697582!important}
+
+
+/* Keep every unselected navigation item in its original sidebar color */
+.side .nav:not(.selected){
+  background:transparent;
+  color:#D8DFEE;
+  box-shadow:none;
+}
+/* Only the currently selected/clicked navigation item is silver */
+.side .nav.selected{
+  background:#F0F2F4;
+  color:#35404C;
+  box-shadow:inset -3px 0 #B8C0C9;
+}
+.side .nav.selected svg{color:#697582!important}
