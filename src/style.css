@@ -129,3 +129,14 @@ footer{color:#929BA7}
 .classcard.tone-card11{--class-accent:#536D76;background:#F6F8F8;border-color:#DDE5E7}
 .classcard .subject{background:color-mix(in srgb,var(--class-accent) 11%,#fff);color:var(--class-accent)}
 .classcard h3,.classcard .delete{color:var(--class-accent)}
+
+
+/* Replace burgundy accents with a restrained silver palette */
+:root{--burgundy:#737D89;--burgundy-deep:#59636F;--burgundy-soft:#ECEFF2}
+.nav.selected{background:#DDE2E7;color:#34404C;box-shadow:inset -3px 0 #AAB3BD}
+.avatar{background:#ECEFF2;color:#59636F}
+.statIcon,.featureIcon{color:#66717D!important;background:#ECEFF2}
+.shortcut>svg,.panelhead>svg,.nav svg,.link svg,.delete svg,.hamb svg,.good svg,.absent svg{color:#737D89!important}
+.subject.tone1{background:#ECEFF2;color:#66717D}
+.classcard.tone-card1{--class-accent:#737D89;background:#F7F8F9;border-color:#DDE1E5}
+.classcard.tone-card1 .subject{background:#ECEFF2;color:#66717D}
