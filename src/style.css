@@ -184,3 +184,7 @@ footer{color:#929BA7}
 
 /* Student roster management */
 .empty{padding:24px 10px;text-align:center;color:#8A96A6;font-size:12px;line-height:2}.classrow .delete{margin-right:4px;padding:7px;border-radius:8px}.classrow .delete:hover{background:#F8ECEC;color:#A64F4F}
+
+
+/* Gradebook */
+.gradeRow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 4px;border-bottom:1px solid #E8ECF2}.gradeRow:last-of-type{border-bottom:0}.gradeRow .grow{min-width:0}.gradeRow .grow small{display:block;margin-top:5px;color:#8290A2;font-size:11px}.gradeRow .grow small strong{color:#526783}.gradeEntry{display:flex;align-items:center;gap:7px;flex-shrink:0}.gradeEntry input{width:88px;min-height:38px;border:1px solid #D9E0E9;border-radius:9px;padding:7px 9px;background:#FBFCFE;color:#27364D;direction:ltr;text-align:center}.gradeEntry .primary{padding:9px 13px;min-height:38px}.gradeChips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.gradeChips span{background:#EEF1F5;color:#59697D;border-radius:7px;padding:3px 8px;font-size:10px}.gradeNote{margin:12px 0 0;padding:10px 12px;border-radius:9px;background:#F5F7FA;color:#78869A;font-size:11px;line-height:1.9}@media(max-width:520px){.gradeRow{align-items:flex-start;flex-direction:column}.gradeEntry{width:100%}.gradeEntry input{flex:1}}
