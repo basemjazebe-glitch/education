@@ -41,3 +41,14 @@ header{background:#fffdf8;border-bottom-color:#e9e1d3}
 footer{color:#a69b8c}
 .search{border-color:#e9e1d3;color:#8f9b9d}
 .search input{background:transparent;color:#243640}
+
+
+/* Navy replaces the remaining green accents; ivory remains only as the neutral canvas */
+:root{--accent-navy:#173b55;--accent-soft:#e8eef4}
+.logo{background:linear-gradient(135deg,#173b55,#102b40);color:#fffdf8}
+.nav.selected{background:#173b55;color:#f0c995;box-shadow:inset -3px 0 #c99a63}
+.eyebrow,.link,.shortcut{color:#173b55}
+.statIcon,.featureIcon{background:#e8eef4;color:#173b55}
+.subject.s2{background:#e8eef4;color:#173b55}
+.l2{border-color:#173b55}
+.good{color:#173b55;background:#e8eef4}
