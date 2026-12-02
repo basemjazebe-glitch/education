@@ -86,3 +86,17 @@ footer{color:#929BA7}
 .classcard h3{color:var(--class-accent)}
 .classcard .delete{color:var(--class-accent)}
 .classcard:hover{transform:translateY(-2px);box-shadow:0 7px 20px #14295712}
+
+/* Six additional class palettes: total twelve */
+.subject.tone6{background:#FCE8E8;color:#B83F52}
+.subject.tone7{background:#E8F0E8;color:#557A3B}
+.subject.tone8{background:#FFF3CC;color:#9A741A}
+.subject.tone9{background:#E9E7F5;color:#5C58A6}
+.subject.tone10{background:#F9E8F2;color:#A64F83}
+.subject.tone11{background:#E5EFF0;color:#3D6F79}
+.classcard.tone-card6{--class-accent:#B83F52;background:#FFF7F7;border-color:#F0D8DC}
+.classcard.tone-card7{--class-accent:#557A3B;background:#F7FAF4;border-color:#DFE9D7}
+.classcard.tone-card8{--class-accent:#9A741A;background:#FFFCF1;border-color:#F0E5BD}
+.classcard.tone-card9{--class-accent:#5C58A6;background:#F7F6FD;border-color:#E1DFF2}
+.classcard.tone-card10{--class-accent:#A64F83;background:#FDF6FA;border-color:#F0DDE9}
+.classcard.tone-card11{--class-accent:#3D6F79;background:#F4F9FA;border-color:#D9E8EA}
