@@ -140,3 +140,12 @@ footer{color:#929BA7}
 .subject.tone1{background:#ECEFF2;color:#66717D}
 .classcard.tone-card1{--class-accent:#737D89;background:#F7F8F9;border-color:#DDE1E5}
 .classcard.tone-card1 .subject{background:#ECEFF2;color:#66717D}
+
+
+/* Selected item in the right-side navigation: light silver highlight */
+.side .nav.selected{
+  background:#F0F2F4;
+  color:#35404C;
+  box-shadow:inset -3px 0 #B8C0C9;
+}
+.side .nav.selected svg{color:#697582!important}
