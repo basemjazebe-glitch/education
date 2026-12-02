@@ -59,3 +59,9 @@ footer{color:#929BA7}
 .secondary{border-color:#DCD5C8;background:var(--white);color:var(--royal)}
 .hamb{color:var(--royal)}
 .shade{background:#14295780}
+
+/* Icon accents — Burgundy */
+.statIcon,.featureIcon{color:var(--burgundy)!important;background:var(--burgundy-soft)}
+.shortcut>svg,.panelhead>svg,.nav svg,.link svg,.delete svg,.hamb svg,.good svg,.absent svg{color:var(--burgundy)!important}
+.logo svg{color:var(--royal-deep)!important}
+.primary svg,.upgrade svg{color:var(--gold-light)!important}
