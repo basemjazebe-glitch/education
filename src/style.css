@@ -100,3 +100,32 @@ footer{color:#929BA7}
 .classcard.tone-card9{--class-accent:#5C58A6;background:#F7F6FD;border-color:#E1DFF2}
 .classcard.tone-card10{--class-accent:#A64F83;background:#FDF6FA;border-color:#F0DDE9}
 .classcard.tone-card11{--class-accent:#3D6F79;background:#F4F9FA;border-color:#D9E8EA}
+
+
+/* Muted, deeper class palette — reduced saturation */
+.subject.tone0{background:#E9EDF2;color:#536783}
+.subject.tone1{background:#F0E9EA;color:#76545F}
+.subject.tone2{background:#F1EBE5;color:#8A6A50}
+.subject.tone3{background:#E9EFEB;color:#587565}
+.subject.tone4{background:#ECE9EF;color:#71647F}
+.subject.tone5{background:#E7EEEE;color:#52777A}
+.subject.tone6{background:#F1E9E8;color:#865C5C}
+.subject.tone7{background:#EAEEE6;color:#6D7653}
+.subject.tone8{background:#F1EEE4;color:#82734F}
+.subject.tone9{background:#EBEAF0;color:#696783}
+.subject.tone10{background:#F0E9ED;color:#806274}
+.subject.tone11{background:#E7ECEC;color:#536D76}
+.classcard.tone-card0{--class-accent:#536783;background:#F7F8FA;border-color:#DFE4EA}
+.classcard.tone-card1{--class-accent:#76545F;background:#FAF7F7;border-color:#E9DFE1}
+.classcard.tone-card2{--class-accent:#8A6A50;background:#FAF8F5;border-color:#E9E1D8}
+.classcard.tone-card3{--class-accent:#587565;background:#F6F9F7;border-color:#DDE7E1}
+.classcard.tone-card4{--class-accent:#71647F;background:#F8F7F9;border-color:#E5E0E9}
+.classcard.tone-card5{--class-accent:#52777A;background:#F5F8F8;border-color:#DCE6E6}
+.classcard.tone-card6{--class-accent:#865C5C;background:#FAF7F7;border-color:#E9DEDE}
+.classcard.tone-card7{--class-accent:#6D7653;background:#F7F8F5;border-color:#E1E5DA}
+.classcard.tone-card8{--class-accent:#82734F;background:#F9F8F3;border-color:#E9E4D6}
+.classcard.tone-card9{--class-accent:#696783;background:#F7F7F9;border-color:#E2E1E9}
+.classcard.tone-card10{--class-accent:#806274;background:#FAF7F9;border-color:#E9E0E5}
+.classcard.tone-card11{--class-accent:#536D76;background:#F6F8F8;border-color:#DDE5E7}
+.classcard .subject{background:color-mix(in srgb,var(--class-accent) 11%,#fff);color:var(--class-accent)}
+.classcard h3,.classcard .delete{color:var(--class-accent)}
