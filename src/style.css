@@ -65,3 +65,24 @@ footer{color:#929BA7}
 .shortcut>svg,.panelhead>svg,.nav svg,.link svg,.delete svg,.hamb svg,.good svg,.absent svg{color:var(--burgundy)!important}
 .logo svg{color:var(--royal-deep)!important}
 .primary svg,.upgrade svg{color:var(--gold-light)!important}
+
+
+/* Distinct class colors — six rotating palettes */
+.subject.tone0{background:#EAF0FA;color:#203C82}
+.subject.tone1{background:#F5E9EE;color:#742B46}
+.subject.tone2{background:#FBEDE0;color:#B9682B}
+.subject.tone3{background:#E8F3ED;color:#28734F}
+.subject.tone4{background:#F0EBFA;color:#7655A6}
+.subject.tone5{background:#E5F2F3;color:#267783}
+.classcard{position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+.classcard:before{content:"";position:absolute;right:0;top:0;bottom:0;width:5px;background:var(--class-accent)}
+.classcard.tone-card0{--class-accent:#203C82;background:#F5F8FE;border-color:#D7E1F4}
+.classcard.tone-card1{--class-accent:#742B46;background:#FCF6F8;border-color:#EEDBE3}
+.classcard.tone-card2{--class-accent:#E58A42;background:#FFFAF5;border-color:#F4E1CF}
+.classcard.tone-card3{--class-accent:#39845D;background:#F5FAF6;border-color:#DCEBE0}
+.classcard.tone-card4{--class-accent:#8063B0;background:#F9F7FD;border-color:#E7DFF3}
+.classcard.tone-card5{--class-accent:#34818A;background:#F4FAFA;border-color:#D8E9EA}
+.classcard .subject{background:color-mix(in srgb,var(--class-accent) 12%,white);color:var(--class-accent)}
+.classcard h3{color:var(--class-accent)}
+.classcard .delete{color:var(--class-accent)}
+.classcard:hover{transform:translateY(-2px);box-shadow:0 7px 20px #14295712}
