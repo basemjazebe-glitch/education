@@ -180,3 +180,7 @@ footer{color:#929BA7}
 .bottomitem.bottomcenter>span:last-child{font-size:9px;color:#F4D6B8}
 .content{padding-bottom:115px}
 @media(max-width:700px){.bottomnav{bottom:calc(8px + env(safe-area-inset-bottom));width:calc(100% - 20px);height:68px;border-radius:18px;padding:5px 7px}.bottomitem{height:54px;font-size:9px}.centerplus{width:50px;height:50px;border-radius:17px}.content{padding-bottom:125px}}
+
+
+/* Student roster management */
+.empty{padding:24px 10px;text-align:center;color:#8A96A6;font-size:12px;line-height:2}.classrow .delete{margin-right:4px;padding:7px;border-radius:8px}.classrow .delete:hover{background:#F8ECEC;color:#A64F4F}
