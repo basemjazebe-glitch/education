@@ -82,7 +82,7 @@ function QuestionBank({classId,className,students,classes,onRecordScore}:{classI
 const [questions,setQuestions]=useState<BankQuestion[]>(()=>JSON.parse(localStorage.getItem('edu_question_bank')||'[]'));
 const [exams,setExams]=useState<BankExam[]>(()=>JSON.parse(localStorage.getItem('edu_exams')||'[]'));
 const [results,setResults]=useState<ExamResult[]>(()=>JSON.parse(localStorage.getItem('edu_exam_results')||'[]'));
-const [mode,setMode]=useState<'bank'|'exam'|'results'>('bank');
+const [mode,setMode]=useState<'bank'|'exam'|'results'|'analytics'>('bank');
 const [subject,setSubject]=useState(''),[topic,setTopic]=useState(''),[type,setType]=useState<BankQuestion['type']>('choice'),[questionText,setQuestionText]=useState(''),[options,setOptions]=useState(['','','','']),[answer,setAnswer]=useState(''),[difficulty,setDifficulty]=useState('متوسط'),[score,setScore]=useState('1'),[examTitle,setExamTitle]=useState(''),[selected,setSelected]=useState<number[]>([]),[activeExam,setActiveExam]=useState<number|null>(null),[studentScores,setStudentScores]=useState<Record<string,string>>({});
 const currentQuestions=questions.filter(q=>q.classId===classId);const sharedQuestions=questions.filter(q=>q.classId!==classId);const classResults=results.filter(r=>r.classId===classId);const averagePercent=classResults.length?classResults.reduce((n,r)=>n+(r.score/Math.max(1,r.total))*100,0)/classResults.length:0;const learnerStats=students.map(student=>{const rows=classResults.filter(r=>r.student===student);return {student,count:rows.length,average:rows.length?rows.reduce((n,r)=>n+(r.score/Math.max(1,r.total))*20,0)/rows.length:0}}).filter(x=>x.count).sort((a,b)=>b.average-a.average);
 const currentExams=exams.filter(e=>e.classId===classId);
