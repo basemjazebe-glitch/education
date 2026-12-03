@@ -18,7 +18,7 @@ const monthNames=['فروردین','اردیبهشت','خرداد','تیر','م�
 const days=jalaliMonthDays(year,month);
 const first=days[0]?new Date(days[0]+'T00:00:00Z').getUTCDay():6;
 const offset=(first+1)%7;
-const fa=(v:number)=>String(v).replace(/\\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
+const fa=(v:number)=>String(v).split('').map(d=>'۰۱۲۳۴۵۶۷۸۹'[Number(d)]??d).join('');
 const move=(delta:number)=>{let m=month+delta,y=year;if(m<1){m=12;y--}if(m>12){m=1;y++}setMonth(m);setYear(y)};
 const choose=(iso:string)=>{onChange(iso);const text=isoToJalali(iso).split('/');setParts({day:text[0],month:text[1],year:text[2]});const p=jalaliParts(new Date(iso+'T12:00:00'));setYear(p.year);setMonth(p.month);setOpen(false)};
 const editPart=(key:'day'|'month'|'year',raw:string)=>{const max=key==='year'?4:2;const digits=faDigits(raw).replace(/[^0-9]/g,'').slice(0,max);const next={...parts,[key]:digits};setParts(next);if(next.day.length===2&&next.month.length===2&&next.year.length===4){const iso=jalaliToISO(Number(next.year),Number(next.month),Number(next.day));if(iso){onChange(iso);setYear(Number(next.year));setMonth(Number(next.month))}}};
