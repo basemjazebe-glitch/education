@@ -314,3 +314,17 @@ footer{color:#929BA7}
 .familyActions button{min-height:34px;font-size:10px}
 .familyActions .delete{margin-right:auto}
 @media(max-width:520px){.familyRecordTop{align-items:flex-start}.familyActions>*{flex:1;justify-content:center}.familyActions .delete{flex:0 0 38px}}
+
+
+/* Family follow-up dashboard */
+.familyStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.familyStat{border:1px solid #E5EAF2;background:#F8FAFD;border-radius:12px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;color:#344054}
+.familyStat b{font-size:22px;color:#203C82}
+.familyStat small{font-size:10px;color:#7B8797}
+.familyStat.active{border-color:#203C82;background:#EDF2FF;box-shadow:inset 0 0 0 1px #203C82}
+.familySearch{display:flex;flex-direction:column;gap:7px;font-size:11px;color:#586579;margin:12px 0}
+.familySearch input{width:100%;min-width:0;border:1px solid #DDE3EC;border-radius:9px;padding:11px;background:#fff;font:inherit}
+.familyFilters{display:flex;gap:7px;flex-wrap:wrap}
+.familyFilters button{border:1px solid #E0E5ED;border-radius:20px;padding:7px 12px;background:#fff;color:#657184;font-size:10px;cursor:pointer}
+.familyFilters button.selected{background:#203C82;color:#fff;border-color:#203C82}
+@media(max-width:480px){.familyStats{gap:6px}.familyStat{padding:10px 4px}.familyStat b{font-size:19px}.familyFilters button{padding:7px 9px}}
