@@ -209,3 +209,17 @@ footer{color:#929BA7}
 /* Persian Jalali date picker and date-entry field */
 .attendanceToolbar .jalaliPicker{position:relative;min-width:190px}.jalaliInput{display:flex;align-items:center;border:1px solid #D9E0E9;border-radius:9px;background:#FBFCFE;overflow:hidden;min-height:42px}.jalaliInput input{width:100%;min-width:0;border:0!important;outline:0!important;background:transparent!important;color:#27364D;padding:9px 11px;font:inherit;font-size:12px;text-align:center;letter-spacing:1px}.jalaliInput button{border:0;background:transparent;color:#737D89;padding:0 11px;display:grid;place-items:center;align-self:stretch}.jalaliInput button:hover{background:#ECEFF2}.jalaliCalendar{position:absolute;z-index:20;top:calc(100% + 7px);right:0;width:280px;padding:12px;background:#fff;border:1px solid #DDE2E7;border-radius:13px;box-shadow:0 12px 32px #14295725}.jalaliCalHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;color:#35445B}.jalaliCalHead b{font-size:12px}.jalaliCalHead button{border:0;background:#F0F2F4;color:#59636F;border-radius:7px;width:30px;height:30px;display:grid;place-items:center}.jalaliCalHead .prevMonth{transform:rotate(180deg)}.jalaliWeek,.jalaliDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.jalaliWeek{margin-bottom:5px;color:#8791A1;font-size:10px}.jalaliDays button,.jalaliDays i{height:31px;border:0;border-radius:7px;background:transparent;color:#35445B;display:grid;place-items:center;font:inherit;font-size:11px}.jalaliDays button:hover{background:#ECEFF2}.jalaliDays button.chosen{background:#203C82;color:#fff}.jalaliToday{width:100%;margin-top:9px;border:1px solid #DDE2E7;background:#F7F8F9;color:#59636F;border-radius:8px;padding:7px;font:inherit;font-size:10px}
 @media(max-width:520px){.attendanceToolbar .jalaliPicker{width:100%}.jalaliCalendar{width:min(280px,calc(100vw - 54px))}}
+
+
+/* Refined Persian date entry: right-to-left segmented day/month/year */
+.attendanceToolbar .jalaliPicker{direction:rtl}
+.jalaliInput.jalaliSegments{direction:rtl;display:flex;align-items:center;gap:3px;padding:3px 6px}
+.jalaliSegments label{display:block;flex:1;min-width:0}
+.jalaliSegments label input{display:block;width:100%;min-width:0;height:34px;padding:5px 2px!important;text-align:center!important;direction:ltr!important;font-variant-numeric:tabular-nums}
+.jalaliSegments>span{color:#8791A1;font-size:13px;line-height:1}
+.jalaliSegments>button{flex:0 0 34px;min-height:34px;border-radius:7px}
+.jalaliSelectors{display:flex;align-items:center;gap:5px;flex:1;min-width:0}
+.jalaliSelectors select{min-width:0;max-width:145px;border:1px solid #DDE2E7;border-radius:7px;background:#F7F8F9;color:#35445B;padding:7px 5px;font:inherit;font-size:11px}
+.jalaliSelectors select:last-child{width:82px}
+.jalaliCalHead{gap:5px}
+@media(max-width:520px){.attendanceToolbar .jalaliPicker{width:100%}.jalaliSelectors select:first-child{flex:1}.jalaliSelectors select:last-child{flex:0 0 78px}}
