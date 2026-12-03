@@ -276,3 +276,22 @@ footer{color:#929BA7}
 .workStudent small{color:#8994A2;font-size:10px}
 @media(max-width:720px){.plannerForm{grid-template-columns:repeat(2,minmax(0,1fr))}.plannerForm .wideField{grid-column:span 2}}
 @media(max-width:430px){.plannerForm{grid-template-columns:1fr}.plannerForm .wideField{grid-column:auto}.weekDay{grid-template-columns:65px minmax(0,1fr);gap:8px}.weekEntry{gap:7px;padding:8px}.weekEntry time{font-size:10px}}
+
+
+/* Monthly reports and family-ready print layout */
+.monthlyActions{display:flex;align-items:end}
+.monthlyReportPrint{padding:22px}
+.monthlyStudentCard{padding:16px 0;border-bottom:1px solid #E8ECF2;break-inside:avoid}
+.monthlyStudentCard:last-child{border-bottom:0}
+.monthlyMetrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:13px 0}
+.monthlyMetrics>div{display:flex;flex-direction:column;gap:5px;padding:11px;background:#F7F9FC;border:1px solid #E8ECF2;border-radius:9px}
+.monthlyMetrics b{font-size:15px;color:#203C82}
+.monthlyMetrics small{font-size:10px;color:#78869A}
+.monthlyFootnote{margin:8px 0 0;color:#66758A;font-size:11px;line-height:1.8}
+.monthlySource{font-size:11px;line-height:2.2;color:#657286;overflow-wrap:anywhere}
+@media(max-width:520px){.monthlyMetrics{grid-template-columns:repeat(2,minmax(0,1fr))}.monthlyReportPrint{padding:14px}.monthlyActions{align-items:stretch}}
+@media print{
+  .monthlyReportPrint{box-shadow:none;border:0;padding:0}
+  .monthlyStudentCard{break-inside:avoid}
+  .monthlyMetrics>div{background:#fff}
+}
