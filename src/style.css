@@ -351,3 +351,14 @@ footer{color:#929BA7}
 
 /* Cross-class question sharing and exam analytics */
 .qbShared{margin:14px 0;padding:13px;border:1px solid #DCE5F2;border-radius:11px;background:#F8FAFD}.qbShared> b{color:#203C82;font-size:12px}.qbShared>p{margin:5px 0 10px;color:#8792A1;font-size:10px}.qbSharedRow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #E8EDF4}.qbSharedRow>span{display:grid;gap:3px;min-width:0}.qbSharedRow b{font-size:11px;color:#35445B}.qbSharedRow small{font-size:9px;color:#8792A1}.qbSharedRow em{font-size:10px;font-style:normal;color:#647187;overflow-wrap:anywhere}.qbSharedRow button{flex-shrink:0;padding:7px 10px;font-size:10px}.qbAnalytics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.qbMetric{padding:13px 8px;border:1px solid #E5EAF2;border-radius:10px;background:#FAFBFD;text-align:center}.qbMetric b{display:block;color:#203C82;font-size:20px}.qbMetric span{font-size:10px;color:#8792A1}.qbAnalytics h3{grid-column:1/-1;margin:8px 0 0;color:#203C82;font-size:13px}.qbLearner{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 55px;gap:5px 10px;align-items:center;padding:9px 0;border-bottom:1px solid #EDF0F4}.qbLearner>span{display:flex;justify-content:space-between;gap:8px;font-size:11px}.qbLearner small{font-size:9px;color:#8792A1}.qbLearner>b{text-align:left;color:#203C82;font-size:12px}.qbLearner>div{grid-column:1/-1;height:7px;border-radius:10px;background:#E9EEF6;overflow:hidden}.qbLearner i{display:block;height:100%;border-radius:10px;background:#6686B8}.qbAnalytics .gradeNote{grid-column:1/-1}@media(max-width:520px){.qbSharedRow{align-items:flex-start;flex-direction:column}.qbAnalytics{gap:6px}.qbMetric b{font-size:17px}}
+
+
+/* Mobile drawer: isolate scrolling and prevent background-page movement */
+@media(max-width:700px){
+  .app{min-height:100vh;min-height:100dvh;perspective:1400px;overflow-x:clip}
+  .app>main{flex:1;min-width:0;transform:translateZ(0);transform-origin:right center;transition:transform .28s ease,filter .28s ease;will-change:transform}
+  .app.menu-open>main{transform:perspective(1400px) translateX(-7px) rotateY(-1.6deg) scale(.995);filter:drop-shadow(-10px 0 18px rgba(20,41,87,.12))}
+  .side{height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;box-shadow:-14px 0 34px rgba(10,24,55,.24)}
+  .side.open{z-index:9}
+  .shade{z-index:8;overscroll-behavior:contain;touch-action:none}
+}
