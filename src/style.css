@@ -243,3 +243,36 @@ footer{color:#929BA7}
   body::before{content:"لطفاً دستگاه را به حالت عمودی بچرخانید";position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:#203C82;color:#fff;font-family:Tahoma,sans-serif;font-size:18px;font-weight:700;direction:rtl}
   .app{visibility:hidden}
 }
+
+
+/* Weekly timetable and homework/exam workspace */
+.plannerStack{display:flex;flex-direction:column;gap:14px;min-width:0}
+.plannerForm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+.plannerForm label{display:flex;flex-direction:column;gap:6px;min-width:0;color:#59677A;font-size:11px}
+.plannerForm input,.plannerForm select,.plannerForm textarea{width:100%;min-width:0;min-height:40px;padding:9px 10px;border:1px solid #D9E0E9;border-radius:9px;background:#FBFCFE;color:#293247;font:inherit;font-size:12px}
+.plannerForm textarea{resize:vertical}
+.plannerForm .jalaliPicker{width:100%}
+.plannerForm .wideField{grid-column:span 2}
+.plannerForm button{min-height:40px;justify-content:center}
+.plannerForm button:disabled{opacity:.5;cursor:not-allowed}
+.weekDay{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:13px 0;border-bottom:1px solid #E8ECF2}
+.weekDay:last-child{border-bottom:0}
+.weekDay> b{color:#203C82;font-size:12px;padding-top:5px}
+.weekDay>div{min-width:0}
+.weekEntry{display:flex;align-items:center;gap:12px;padding:9px 11px;margin-bottom:7px;background:#F7F9FC;border:1px solid #E6EBF2;border-radius:9px}
+.weekEntry time{font-size:11px;color:#203C82;white-space:nowrap;direction:ltr}
+.weekEntry>span{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.weekEntry strong{font-size:12px;color:#293247}
+.weekEntry small,.muted{font-size:10px;color:#8994A2}
+.workCard .panelhead h3{margin:6px 0 3px;color:#293247;font-size:14px}
+.workTag{display:inline-flex;padding:4px 8px;border-radius:6px;background:#E9F0FF;color:#294D8E;font-size:10px}
+.examTag{background:#FFF1E6;color:#9B5722}
+.workDescription{font-size:12px;line-height:1.9;color:#657286;white-space:pre-wrap}
+.workProgress{height:7px;border-radius:20px;background:#EDF0F4;overflow:hidden;margin:12px 0}
+.workProgress span{display:block;height:100%;background:#4773B8;border-radius:20px}
+.workStudent{display:flex;align-items:center;gap:9px;padding:9px 2px;border-top:1px solid #EDF0F4;font-size:11px}
+.workStudent input{accent-color:#294D8E;width:16px;height:16px}
+.workStudent span{flex:1;color:#35445B}
+.workStudent small{color:#8994A2;font-size:10px}
+@media(max-width:720px){.plannerForm{grid-template-columns:repeat(2,minmax(0,1fr))}.plannerForm .wideField{grid-column:span 2}}
+@media(max-width:430px){.plannerForm{grid-template-columns:1fr}.plannerForm .wideField{grid-column:auto}.weekDay{grid-template-columns:65px minmax(0,1fr);gap:8px}.weekEntry{gap:7px;padding:8px}.weekEntry time{font-size:10px}}
