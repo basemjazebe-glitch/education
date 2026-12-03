@@ -1,0 +1,13 @@
+{
+  "name": "EDUCATION | دستیار هوشمند آموزش",
+  "short_name": "EDUCATION",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f4e9",
+  "theme_color": "#203C82",
+  "description": "پنل مدیریت آموزشی معلمان و استادان"
+}
