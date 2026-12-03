@@ -223,3 +223,8 @@ footer{color:#929BA7}
 .jalaliSelectors select:last-child{width:82px}
 .jalaliCalHead{gap:5px}
 @media(max-width:520px){.attendanceToolbar .jalaliPicker{width:100%}.jalaliSelectors select:first-child{flex:1}.jalaliSelectors select:last-child{flex:0 0 78px}}
+
+/* Elementary descriptive assessment controls */
+.gradeEntry select{min-width:175px;max-width:230px;min-height:38px;border:1px solid #D9E0E9;border-radius:9px;padding:7px 10px;background:#FBFCFE;color:#27364D;font:inherit;font-size:11px}
+.gradeEntry select:focus{outline:2px solid #DDE2E7;outline-offset:1px}
+@media(max-width:520px){.gradeEntry select{flex:1;max-width:none}}
