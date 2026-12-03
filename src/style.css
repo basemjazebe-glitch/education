@@ -295,3 +295,22 @@ footer{color:#929BA7}
   .monthlyStudentCard{break-inside:avoid}
   .monthlyMetrics>div{background:#fff}
 }
+
+
+/* Family communication register */
+.familyRecord{padding:16px 2px;border-bottom:1px solid #E8ECF2;min-width:0}
+.familyRecord:last-child{border-bottom:0}
+.familyRecordTop{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.familyRecordTop>div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.familyRecordTop b{font-size:13px;color:#293247}
+.familyRecordTop small,.familyMeta{font-size:10px;color:#8792A1;line-height:1.8}
+.familyRecord h3{margin:11px 0 6px;font-size:13px;color:#203C82}
+.familySummary{margin:0;color:#526174;font-size:12px;line-height:2;white-space:pre-wrap;overflow-wrap:anywhere}
+.familyMeta{margin:6px 0}
+.familyOpen,.familyDone{flex-shrink:0;border-radius:20px;padding:5px 9px;font-size:10px}
+.familyOpen{background:#FFF3E5;color:#986023}
+.familyDone{background:#EAF3ED;color:#477257}
+.familyActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.familyActions button{min-height:34px;font-size:10px}
+.familyActions .delete{margin-right:auto}
+@media(max-width:520px){.familyRecordTop{align-items:flex-start}.familyActions>*{flex:1;justify-content:center}.familyActions .delete{flex:0 0 38px}}
