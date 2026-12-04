@@ -89,6 +89,38 @@ app.get("/api/auth/me", async (req, res) => {
   }
 });
 
+
+const planCatalog = [
+  { id: "FREE", title: "رایگان", description: "برای شروع و استفاده فردی", priceRial: null, limits: { classrooms: 2, studentsPerClass: 40, monthlyExams: 5 }, features: ["مدیریت کلاس و فراگیران", "حضور و غیاب", "دفتر نمرات پایه"] },
+  { id: "PROFESSIONAL", title: "حرفه‌ای", description: "برای معلمان و مدرسان فعال", priceRial: null, limits: { classrooms: 30, studentsPerClass: 100, monthlyExams: 100 }, features: ["تمام امکانات رایگان", "گزارش‌های پیشرفته", "خروجی و پشتیبان‌گیری حرفه‌ای", "آزمون‌ساز و تحلیل عملکرد"] },
+  { id: "SCHOOL", title: "مدارس و مؤسسات", description: "برای استفاده سازمانی و چندمعلمه", priceRial: null, limits: { classrooms: 500, studentsPerClass: 1000, monthlyExams: 1000 }, features: ["مدیریت چندمعلمه", "گزارش تجمیعی مدرسه", "مدیریت متمرکز کاربران"] },
+] as const;
+
+app.get("/api/billing/plans", (_req, res) => res.json({ plans: planCatalog, currency: "IRR", paymentEnabled: false }));
+
+app.get("/api/billing/me", async (req, res) => {
+  const header = req.header("authorization");
+  if (!header?.startsWith("Bearer ")) return res.status(401).json({ error: "برای مشاهده اشتراک وارد شوید." });
+  try {
+    const payload = jwt.verify(header.slice(7), jwtSecret!) as TokenPayload;
+    const user = await prisma.user.findUnique({
+      where: { id: payload.sub },
+      select: { id: true, subscriptions: { orderBy: { createdAt: "desc" }, take: 1 } },
+    });
+    if (!user) return res.status(401).json({ error: "حساب کاربری یافت نشد." });
+    const subscription = user.subscriptions[0];
+    const isActive = !!subscription && subscription.status === "ACTIVE" && (!subscription.endsAt || subscription.endsAt > new Date());
+    return res.json({
+      plan: isActive ? subscription.plan : "FREE",
+      status: isActive ? "ACTIVE" : "FREE",
+      expiresAt: isActive ? subscription.endsAt : null,
+      paymentEnabled: false,
+    });
+  } catch {
+    return res.status(401).json({ error: "نشست معتبر نیست؛ دوباره وارد شوید." });
+  }
+});
+
 app.use((error: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
   console.error("Unhandled API error", error);
   res.status(500).json({ error: "خطای داخلی سرور." });
