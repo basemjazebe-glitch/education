@@ -22,6 +22,56 @@ enum AttemptStatus {
   SUBMITTED
 }
 
+enum SubscriptionPlan {
+  FREE
+  PROFESSIONAL
+  SCHOOL
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  EXPIRED
+  CANCELLED
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+}
+
+
+model Subscription {
+  id        String             @id @default(cuid())
+  userId    String
+  plan      SubscriptionPlan  @default(FREE)
+  status    SubscriptionStatus @default(ACTIVE)
+  startsAt  DateTime           @default(now())
+  endsAt    DateTime?
+  createdAt DateTime           @default(now())
+  updatedAt DateTime           @updatedAt
+  user      User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  payments  Payment[]
+  @@index([userId, status, endsAt])
+}
+
+model Payment {
+  id             String        @id @default(cuid())
+  userId         String
+  subscriptionId String?
+  provider       String
+  authority      String        @unique
+  amountRial     BigInt
+  status         PaymentStatus @default(PENDING)
+  referenceId    String?
+  createdAt      DateTime      @default(now())
+  paidAt         DateTime?
+  user           User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subscription   Subscription? @relation(fields: [subscriptionId], references: [id], onDelete: SetNull)
+  @@index([userId, status])
+}
+
 model User {
   id           String      @id @default(cuid())
   fullName     String
@@ -33,6 +83,8 @@ model User {
   classrooms  Classroom[] @relation("TeacherClassrooms")
   enrollments Enrollment[]
   attempts    ExamAttempt[]
+  subscriptions Subscription[]
+  payments    Payment[]
 }
 
 model Classroom {
